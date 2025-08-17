@@ -1,0 +1,17 @@
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (2, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (3, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (4, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (5, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (6, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (7, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (8, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (9, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (10, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (11, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (12, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (13, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (14, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (15, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (16, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (17, 'Rua AAAA numero 20', 'Michelle', 'Female', 'Pevidor Gomes Reis');
+INSERT INTO REST_SPRING.person (id, address, first_name, gender, last_name) VALUES (18, 'Rua Jão Pereira numero 408', 'Adrean', 'Male', 'Felippe Mattos de Moura');
